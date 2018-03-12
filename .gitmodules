@@ -1,0 +1,9 @@
+[submodule "themes/-f"]
+	path = themes/-f
+	url = https://github.com/okkur/syna
+[submodule "themes/syna"]
+	path = themes/syna
+	url = https://github.com/okkur/syna
+[submodule "themes/--force"]
+	path = themes/--force
+	url = https://github.com/okkur/syna
