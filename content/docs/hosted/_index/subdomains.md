@@ -13,6 +13,6 @@ subtitle = "List of subdomains for each type that you can use in `CNAME` and `A`
 | :--- | :--- | :--- |
 | txtd.io | General - Used for `host` and `path` types | [**host** - **path**](/docs/specification/) |
 | docker.txtd.io | dockerv2 - Redirect Docker CLI requests to a docker image or registry | [**dockerv2**](/docs/specification/#dockerv2-type) |
-| git.txtd.io | git - Redirect requests to a git repository | [**git**](/docs/specification/#git-type) |
+| git.txtd.io | git - Redirect requests to a git repository | **git** |
 | gometa.txtd.io | gometa - Vanity URI for Go packages | [**gometa**](/docs/specification/#gometa-type) |
 | proxy.txtd.io | proxy - Proxy requests to a custom upstream | [**proxy**](/docs/specification/#proxy-type-experimental) |

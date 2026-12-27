@@ -71,7 +71,7 @@ or a week to all `301` redirects.
 ## Description
 
 `host` is the most simple type. Using `host` you can redirect an incoming request to a specific endpoint with a custom status code defined in the TXT record.
-For example records you can check [host](https://about.txtdirect.org/docs/examples/#host).
+For example records you can check [host](/docs/examples/host/).
 
 ## Record fields
 
