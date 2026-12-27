@@ -1,19 +1,15 @@
 [build]
   publish = "public"
-  command = "hugo"
+  command = "hugo --minify"
+
+[build.environment]
+  HUGO_VERSION = "0.170.1"
 
 [context.production.environment]
-  HUGO_VERSION = "0.61.0"
   HUGO_ENV = "production"
 
 [context.deploy-preview]
-  command = "hugo -b $DEPLOY_PRIME_URL"
-
-[context.deploy-preview.environment]
-  HUGO_VERSION = "0.61.0"
+  command = "hugo -b \"$DEPLOY_PRIME_URL\" --minify"
 
 [context.branch-deploy]
-  command = "hugo -b $DEPLOY_PRIME_URL"
-
-[context.branch-deploy.environment]
-HUGO_VERSION = "0.61.0"
+  command = "hugo -b \"$DEPLOY_PRIME_URL\" --minify"
