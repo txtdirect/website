@@ -6,5 +6,5 @@ weight = 20
   icon = "fas fa-cogs"
 +++
 
-Let us worry about the global and fault tolerant backend infrastructure while you control and manage your redirect data within your DNS records.  
-Get started with our [hosted service](/hosted)
+Let us manage the global, fault-tolerant anycast infrastructure at `txtd.io` while you control and manage all redirect data within your own DNS zone.  
+Get started with our [hosted service](/hosted/).

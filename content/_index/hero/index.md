@@ -19,6 +19,11 @@ subtitle = "DNS TXT-record based redirects"
 
 [[buttons]]
   text = "Try our hosted service"
-  url = "/hosted"
+  url = "/hosted/"
   color = "primary"
+
+[[buttons]]
+  text = "Read the Docs"
+  url = "/docs/"
+  color = "light"
 +++
