@@ -8,7 +8,7 @@ align = "center"
 +++
 
 <div class="text-center">
-<h1><span class="badge badge-light"><script type="text/javascript" src="https://www.site24x7.eu/app/website-uptime.html?v=MZOi88gTJkbtqzLI3TWRcC2saQ8GsNfsmq7OXOai19g="></script><noscript>99+%</noscript> Uptime</span></h1>
+<h1><span class="badge badge-light">99+% Uptime</span></h1>
 <i>monitored by site24x7</i>
 
 <br>
