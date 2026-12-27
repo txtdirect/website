@@ -1,70 +1,18 @@
 +++
-fragment = "table"
+fragment = "item"
 date = "2020-01-23"
 weight = 100
 background = "secondary"
+align = "center"
 
 title = "Prometheus Metrics"
-subtitle= "List of metrics and their required labels"
-
-[header]
-  [[header.values]]
-    text = "Metric Name"
-
-  [[header.values]]
-    text = "[Metric Labels](#metrics-labels)"
-  
-  [[header.values]]
-    text = "Metric Description"
-
-[[rows]]
-  [[rows.values]]
-    text = "txtdirect_redirect_count_total"
-
-  [[rows.values]]
-    text = "{host}"
-
-  [[rows.values]]
-    text = "Total requests per host"
-
-[[rows]]
-  [[rows.values]]
-    text = "txtdirect_redirect_status_count_total"
-
-  [[rows.values]]
-    text = "{host, status}"
-
-  [[rows.values]]
-    text = "Total returned statuses per host"
-
-[[rows]]
-  [[rows.values]]
-    text = "txtdirect_redirect_type_count_total"
-
-  [[rows.values]]
-    text = "{host, type}"
-
-  [[rows.values]]
-    text = "Total requests for each host based on type"
-
-[[rows]]
-  [[rows.values]]
-    text = "txtdirect_fallback_type_count_total	"
-
-  [[rows.values]]
-    text = "{host, type, fallback}"
-
-  [[rows.values]]
-    text = "Total fallbacks triggered for each type"
-
-[[rows]]
-  [[rows.values]]
-    text = "txtdirect_redirect_path_count_total	"
-
-  [[rows.values]]
-    text = "{host, path}"
-
-  [[rows.values]]
-    text = "Total redirects per path for each host"
-
+subtitle = "List of metrics and their required labels"
 +++
+
+| Metric Name | [Metric Labels](#metrics-labels) | Metric Description |
+| :--- | :--- | :--- |
+| txtdirect_redirect_count_total | {host} | Total requests per host |
+| txtdirect_redirect_status_count_total | {host, status} | Total returned statuses per host |
+| txtdirect_redirect_type_count_total | {host, type} | Total requests for each host based on type |
+| txtdirect_fallback_type_count_total | {host, type, fallback} | Total fallbacks triggered for each type |
+| txtdirect_redirect_path_count_total | {host, path} | Total redirects per path for each host |

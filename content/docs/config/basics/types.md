@@ -1,58 +1,19 @@
 +++
-fragment = "table"
+fragment = "item"
 date = "2020-01-23"
 weight = 100
 background = "secondary"
+align = "center"
 
 title = "Redirect Types"
-subtitle= "List of supported redirect types"
-
-[header]
-  [[header.values]]
-  text = "Type Name"
-
-  [[header.values]]
-  text = "Type Description"
-
-[[rows]]
-  [[rows.values]]
-  text = "www"
-
-  [[rows.values]]
-  text = "Redirect all requests to \"www\"-subdomain"
-
-[[rows]]
-  [[rows.values]]
-  text = "host"
-
-  [[rows.values]]
-  text = "Redirect to host provided in TXT record"
-
-[[rows]]
-  [[rows.values]]
-  text = "path"
-
-  [[rows.values]]
-  text = "Enable path based redirects"
-
-[[rows]]
-  [[rows.values]]
-  text = "gometa"
-
-  [[rows.values]]
-  text = "Enable Go package meta/vanity redirects"
-
-[[rows]]
-  [[rows.values]]
-  text = "dockerv2"
-
-  [[rows.values]]
-  text = "Redirect to docker registry or image provided in TXT record"
-
-[[rows]]
-  [[rows.values]]
-  text = "proxy"
-
-  [[rows.values]]
-  text = "Proxy the request to endpoint provided in TXT record"
+subtitle = "List of supported redirect types"
 +++
+
+| Type Name | Type Description |
+| :--- | :--- |
+| www | Redirect all requests to "www"-subdomain |
+| host | Redirect to host provided in TXT record |
+| path | Enable path based redirects |
+| gometa | Enable Go package meta/vanity redirects |
+| dockerv2 | Redirect to docker registry or image provided in TXT record |
+| proxy | Proxy the request to endpoint provided in TXT record |
