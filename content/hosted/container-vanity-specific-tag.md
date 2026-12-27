@@ -23,7 +23,7 @@ c.txtdirect.org                    86000 IN CNAME   docker.txtd.io.
 _redirect.c.txtdirect.org          86400 IN TXT     "v=txtv0;type=dockerv2;to=https://gcr.io/txtdirect-223710/txtdirect:dev-3fd9be"
 ```
 
-### Options
+### Options {#container-vanity-specific-tag-options}
 **to=** sets the backend URL for the registry/container  
 **website=** (non container traffic) sets the general fallback URL  
 **root=** (non container traffic) sets the fallback URL, when the root path is requested

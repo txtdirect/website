@@ -25,6 +25,6 @@ txtdirect.org             86000 IN AAAA    2a0e:c885:5::1
 _redirect.txtdirect.org   86000 IN TXT     "v=txtv0;type=host;to=https://about.txtdirect.org"
 ```
 
-### Options
+### Options {#host-root-options}
 **to=** sets the URL to redirect to  
 **code=** can change the redirect code used such as 301 or 302  

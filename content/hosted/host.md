@@ -23,6 +23,6 @@ www.txtdirect.org             86000 IN CNAME   txtd.io.
 _redirect.www.txtdirect.org   86000 IN TXT     "v=txtv0;type=host;to=https://about.txtdirect.org"
 ```
 
-### Options
+### Options {#host-options}
 **to=** sets the URL to redirect to  
 **code=** can change the redirect code used such as 301 or 302  

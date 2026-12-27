@@ -39,11 +39,11 @@ _redirect._.firstmatch.example.com
 _redirect._._.example.com
 ```
 
-### Options
-#### path
+### Options {#path-options}
+#### path {#path-option-path}
 **to=** sets the fallback URL, if no specific path subdomain is matched  
 **root=** sets the fallback URL, when the root path is requested
 
-#### host
+#### host {#path-option-host}
 **to=** sets the URL to redirect to  
 **code=** can change the redirect code used such as 301 or 302

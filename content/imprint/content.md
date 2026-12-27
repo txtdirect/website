@@ -38,7 +38,7 @@ Our website contains links to external third-party websites over whose content w
 
 Continuous monitoring of the content of linked pages is unreasonable without concrete indications of a legal infringement. Should any legal infringement become known to us, we will remove the respective link without undue delay.
 
-## Copyright
+## Copyright {#imprint-copyright}
 The content and works on these web pages are subject to German copyright law (*Urheberrechtsgesetz* – UrhG). Unless otherwise indicated (such as source code or content explicitly licensed under an open-source or Creative Commons license) or expressly permitted by statutory provisions (Sections 44a et seq. UrhG), any reproduction, adaptation, distribution, or other form of exploitation requires the prior written consent of the respective rights holder. Downloads and copies of this website are permitted solely for private, non-commercial use (Section 53 UrhG) unless broader license terms apply. Unauthorized exploitation of copyrighted works is punishable under Section 106 UrhG.
 
 Where content on this website was not created by the operator, third-party copyrights are respected. Should you nevertheless become aware of a copyright infringement, please notify us accordingly; upon becoming aware of any legal infringement, we will remove such content immediately.
