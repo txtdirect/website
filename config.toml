@@ -41,6 +41,9 @@ DefaultContentLanguage = "en"
     favicon_png = "favicon.png"
     favicon_svg = "favicon.svg"
 
+  [params.fontawesome]
+    subsets = ["brands", "solid"]
+
   # Piwik tracking
   [params.analytics.piwik]
     url = "https://stats.okkur.net"
