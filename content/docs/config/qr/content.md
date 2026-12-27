@@ -5,6 +5,7 @@ weight = 200
 title = "QR"
 
 [sidebar]
+  mobile_order = "top"
   enable = true
   sticky = true
 +++

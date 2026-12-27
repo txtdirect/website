@@ -5,6 +5,7 @@ weight = 400
 title = "Gometa"
 
 [sidebar]
+  mobile_order = "top"
   enable = true
 +++
 

@@ -4,6 +4,7 @@ title = "Record Examples"
 weight = 300
 
 [sidebar]
+  mobile_order = "top"
   enable = true
 +++
 

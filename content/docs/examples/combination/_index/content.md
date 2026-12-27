@@ -4,6 +4,7 @@ title = "Combination"
 weight = 300
 
 [sidebar]
+  mobile_order = "top"
   enable = true
 +++
 

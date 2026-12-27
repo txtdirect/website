@@ -4,6 +4,7 @@ title = "Configuration"
 weight = 100
 
 [sidebar]
+  mobile_order = "top"
   enable = true
 +++
 

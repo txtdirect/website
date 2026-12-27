@@ -5,6 +5,7 @@ weight = 100
 title = "Host"
 
 [sidebar]
+  mobile_order = "top"
   enable = true
 +++
 

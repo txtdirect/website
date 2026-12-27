@@ -5,6 +5,7 @@ weight = 200
 title = "Prometheus Metrics"
 
 [sidebar]
+  mobile_order = "top"
   enable = true
   sticky = true
 +++

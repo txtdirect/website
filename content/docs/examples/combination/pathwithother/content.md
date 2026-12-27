@@ -5,6 +5,7 @@ weight = 200
 title = "Path with other types"
 
 [sidebar]
+  mobile_order = "top"
   enable = true
 +++
 

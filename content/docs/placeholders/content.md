@@ -5,6 +5,7 @@ weight = 200
 title = "Placeholders"
 
 [sidebar]
+  mobile_order = "top"
   enable = true
 +++
 

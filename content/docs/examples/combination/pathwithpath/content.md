@@ -5,6 +5,7 @@ weight = 100
 title = "Path with Path (chaining)"
 
 [sidebar]
+  mobile_order = "top"
   enable = true
 +++
 

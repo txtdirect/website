@@ -5,6 +5,7 @@ weight = 200
 title = "Path"
 
 [sidebar]
+  mobile_order = "top"
   enable = true
 +++
 

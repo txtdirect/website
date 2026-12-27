@@ -6,6 +6,7 @@ weight = 300
 title = "Dockerv2"
 
 [sidebar]
+  mobile_order = "top"
   enable = true
 +++
 

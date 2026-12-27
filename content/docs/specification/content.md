@@ -5,6 +5,7 @@ weight = 100
 title = "Specification"
 
 [sidebar]
+  mobile_order = "top"
   enable = true
   sticky = true
 +++

@@ -5,6 +5,7 @@ weight = 100
 title = "Predefined Regex"
 
 [sidebar]
+  mobile_order = "top"
   enable = true
 +++
 

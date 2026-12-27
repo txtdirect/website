@@ -5,6 +5,7 @@ weight = 500
 title = "Proxy"
 
 [sidebar]
+  mobile_order = "top"
   enable = true
 +++
 

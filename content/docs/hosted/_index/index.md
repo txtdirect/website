@@ -1,4 +1,3 @@
 +++
-title = "Hosted Instance"
-weight = 500
+headless = true
 +++

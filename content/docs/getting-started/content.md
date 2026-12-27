@@ -5,6 +5,7 @@ weight = 100
 title = "Getting Started"
 
 [sidebar]
+  mobile_order = "top"
   enable = true
   sticky = true
 +++
@@ -39,7 +40,7 @@ $ docker pull c.txtdirect.org/txtdirect:v0.4.0
 
 ## Run TXTDirect
 
-To run an instance of TXTDirect you have to write an configuration file and give it to the TXTDirect binary or container. More details about the types and their configurations are available in the [Configuration](/docs/configuration) page.
+To run an instance of TXTDirect you have to write an configuration file and give it to the TXTDirect binary or container. More details about the types and their configurations are available in the [Configuration](/docs/config/) page.
 
 Run an TXTDirect instance using the following command:
 

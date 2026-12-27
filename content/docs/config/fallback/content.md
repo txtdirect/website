@@ -5,6 +5,7 @@ weight = 101
 title = "Fallback"
 
 [sidebar]
+  mobile_order = "top"
   enable = true
   sticky = true
 +++

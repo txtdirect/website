@@ -5,6 +5,7 @@ weight = 100
 title = "Hosted Instance"
 
 [sidebar]
+  mobile_order = "top"
   enable = true
 +++
 
