@@ -7,6 +7,7 @@ price = "$4000/year"
 currency = "usd"
 highlight = true
 button_text = "Subscribe to Premium"
+button_url = "mailto:txtdirect@rekkur.com?subject=TXTDirect%20Premium%20Plan"
 
 [[features]]
   text = "**Hosting** Priority Infrastructure"

@@ -6,7 +6,7 @@ title = "Enterprise plan"
 price = "Custom"
 
 button_text = "Contact us"
-button_url = "https://about.rekkur.com/?e=P2V2ZW50PWNvbnRhY3Q6dXBkYXRlJm1lc3NhZ2U9LVRYVERpcmVjdCB0eHRkLmlvIEVudGVycHJpc2UgcGxhbi0KTGV0IHVzIGtub3cgd2hhdCB5b3UgbmVlZDoK"
+button_url = "mailto:txtdirect@rekkur.com?subject=TXTDirect%20Enterprise%20Plan"
 
 [[features]]
   text = "**Hosting** Priority infrastructure"
