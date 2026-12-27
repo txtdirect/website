@@ -3,10 +3,6 @@ fragment = "content"
 weight = 200
 
 title = "Basics"
-
-[sidebar]
-  mobile_order = "top"
-  enable = true
 +++
 
 To use TXTDirect's hosted service you first have to add a `CNAME` or `A` record
