@@ -3,6 +3,7 @@ fragment = "content"
 weight = 200
 background = "white"
 title = "Subscribe via Email"
+heading = "h1"
 title_align = "center"
 +++
 

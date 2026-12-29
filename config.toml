@@ -5,7 +5,7 @@ title = "TXTDirect - DNS TXT-record based redirects"
 theme = "syna"
 version = "0.3.0"
 enableGitInfo = true
-disableKinds = ["RSS", "taxonomy"]
+disableKinds = ["RSS", "taxonomy", "term"]
 
 [outputs]
   home = ["HTML", "JSON"]

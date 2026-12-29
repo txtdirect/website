@@ -2,6 +2,7 @@ themes/*
 public/*
 resources/*
 .hugo_build.lock
+assets/jsconfig.json
 
 # Local Netlify folder
 .netlify
