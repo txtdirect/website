@@ -10,7 +10,7 @@ title = "Prometheus Metrics"
   sticky = true
 +++
 
-# Metrics Labels
+## Metrics Labels
 
 ---
 
@@ -22,7 +22,7 @@ title = "Prometheus Metrics"
 | {fallback} | Fallback Type (global, to, website, root)         |
 | {status}   | Response's status code                            |
 
-# Prometheus config
+## Prometheus config
 
 ---
 

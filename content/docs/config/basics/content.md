@@ -10,7 +10,7 @@ title = "Basics"
   sticky = true
 +++
 
-# Configuring types
+## Configuring types
 
 ---
 
@@ -38,7 +38,7 @@ txtdirect {
 }
 ```
 
-# DNS Resolver
+## DNS Resolver
 
 ---
 
@@ -50,7 +50,7 @@ txtdirect {
 }
 ```
 
-# Logs
+## Logs
 
 ---
 

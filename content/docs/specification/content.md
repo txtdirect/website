@@ -12,9 +12,9 @@ title = "Specification"
 
 _The specification can be considered stable, but slight changes might happen in the future._
 
-# General Requirements
+## General Requirements
 
-## TXT record
+### TXT record
 
 - Record must not exceed 255 characters
 - Record key-value pairs must be delimited by semicolons ";"
@@ -23,11 +23,11 @@ _The specification can be considered stable, but slight changes might happen in 
 - Ordering key-value pairs can be done
 - Arbitrary data/non key-value pairs can be used and will be ignored
 
-## Location/Zone
+### Location/Zone
 
 - TXT record must be accessible under the subdomain "\_redirect"
 
-## URLs
+### URLs
 
 - All URLs must be encoded
 - ";" must be escaped as "%3B"
@@ -44,7 +44,7 @@ Further links about URL encoding:
 https://en.wikipedia.org/wiki/Percent-encoding  
 https://tools.ietf.org/html/rfc3986#page-11
 
-## Multipart Records
+### Multipart Records
 
 TXT records that are longer than 255 characters should be split into multiple parts.
 As mentioned in [RFC4408](https://tools.ietf.org/html/rfc4408), "A single text DNS record can be composed of more than one string.
@@ -55,7 +55,7 @@ Example:
 _redirect.multipart.example.com     3600 IN TXT    "v=txtv0;type=host" "code=301" "to=https://txtdirect.org"
 ```
 
-## Cache Headers
+### Cache Headers
 
 TXTDirect adds an `Cache-Control` header with duration of 1 week by default
 to all `301` redirects.
@@ -66,14 +66,14 @@ or a week to all `301` redirects.
 
 ---
 
-# Host Type
+## Host Type
 
-## Description
+### Description
 
 `host` is the most simple type. Using `host` you can redirect an incoming request to a specific endpoint with a custom status code defined in the TXT record.
 For example records you can check [host](/docs/examples/host/).
 
-## Record fields
+### Record fields
 
 **Type**
 
@@ -108,9 +108,9 @@ For example records you can check [host](/docs/examples/host/).
 
 ---
 
-# Path Type
+## Path Type
 
-## Description
+### Description
 
 Sometimes you may need to redirect a request coming into a single host/domain to separate locations based on the request's path. One common use-case is a URL shortener.
 `path` type extracts each directory by default. Each directory is used to generate a new sub zone to fetch the TXT record from. To reorder the default order you can use the `from=` field.
@@ -121,7 +121,7 @@ Sometimes you may need to redirect a request coming into a single host/domain to
 the request's path. The matches from this regex would get used to construct the sub zones
 and they're also available as numbered regex [placeholders](/docs/placeholders).
 
-### Path Sanitization
+#### Path Sanitization
 
 To use the request's path for generating the zone address it needs to be normalized into allowed DNS chars. For example `.`(dot) is replaced with `-`(dash) to keep each match in its own zone. You can visit [RFC1034](https://tools.ietf.org/html/rfc1034) for more information about the allowed chars.
 
@@ -130,7 +130,7 @@ The request's path is used to construct the zone address, which provides the red
 A custom ordering can be achieved by using the `from=` field. It will reorder the sub zones accordingly.
 If a custom regex is configured with the `re=` field each match is used as a sub zone. Ordering can be modified by using named matches. The default ordering will use the first match as the first sub zone and continue until there are no new matches.
 
-## Wildcards
+### Wildcards
 
 If a specific record is non-existent it will fallback to a wildcard record, if available.
 Wildcard records can be set using `_` such as `_redirect._.path.example.com`.  
@@ -150,7 +150,7 @@ https://path.example.test -> https://about.txtdirect.org/docs/specification/#pat
 https://path.example.test/wildcards -> https://about.txtdirect.org/docs/specification/#wildcards
 ```
 
-### Multi-level wildcards
+#### Multi-level wildcards
 
 Wildcard records can have more than just one placeholder and be multi-level. By default the incoming request's path would get reversed and then used to generate a zone address. For example if the request's path is `/first/second` the resulting zone address would be `second.first.host.tld`.
 The order can be custimzed using a simplified regex aka the `from=` field. For example look at these sample records:
@@ -167,7 +167,7 @@ Now if the incoming request's path is `/first/second` it would use the `_redirec
 
 If the request's path is neither of those cases, it would then use the last wildcard record. So if the request's path for example is `/not/available`, it would use the `_redirect._._.path.example.test` record and get redirected to `https://nothing.example.test`.
 
-## Record Fields
+### Record Fields
 
 **Type**
 
@@ -216,9 +216,9 @@ If the request's path is neither of those cases, it would then use the last wild
 
 ---
 
-# Dockerv2 Type
+## Dockerv2 Type
 
-## Description
+### Description
 
 The `dockerv2` type enables vanity URLs for your container images. Using your own URl for container images enables easier switching between your backend infrastructure/storage and adds more control.
 The type implements the Docker registry API v2 and redirects requests for both metadata and image blobs to the backend storage. All data besides the redirect is therefore served by your underlying infrastructure such as Google Container Registry (gcr.io).
@@ -229,7 +229,7 @@ The upstream endpoint used for `to=` can be different depending on the use case.
 2. Image link enables serving available tags for a specific image under various image names.
 3. Referencing the root of a container registry enables the full serving of the registry under this specific domain.
 
-## Record Fields
+### Record Fields
 
 **Type**
 
@@ -266,14 +266,14 @@ The upstream endpoint used for `to=` can be different depending on the use case.
 
 ---
 
-# Gometa Type
+## Gometa Type
 
-## Description
+### Description
 
 The `gometa` type enables vanity URLs for your Go packages. Using your own URL for packages, enables easier switching between your backend hosting service (GitHub, etc.) and lets you have custom import path for your package, independent of your hosting service. Using `gometa` you can switch your hosting service without worrying about impacting downstream for your users.
 Using `gometa` type you can point to a Go package inside your records using the `to=` field and we use that URI to generate a simple HTML page that only contains go-import and go-source **(Only for packages served on GitHub)** tags for `go get` to use it and find your package.
 
-## Record fields
+### Record fields
 
 **Type**
 
@@ -321,9 +321,9 @@ Using `gometa` type you can point to a Go package inside your records using the 
 
 ---
 
-# Proxy Type (experimental)
+## Proxy Type (experimental)
 
-## Description
+### Description
 
 The `proxy` type let's you proxy your requests to a specific upstream. It reads the upstream from the record's `to=` field and reverse proxies the request.
 
@@ -350,7 +350,7 @@ The `proxy` type let's you proxy your requests to a specific upstream. It reads 
 
 ---
 
-# Wildcard Records
+## Wildcard Records
 
 A wildcard DNS record is a record in a DNS zone that will match requests for non-existent domain names. For example you can specify a record that matches all the subdomains that don't have a specific TXT record.
 
@@ -380,7 +380,7 @@ specific.example.test -> http://specific.test
 *.example.test        -> http://wildcard.test
 ```
 
-# Custom Headers
+## Custom Headers
 
 Custom headers can be added to the responses with specifing them inside the records. For example to add a HSTS header to the responses you can use the following example:
 

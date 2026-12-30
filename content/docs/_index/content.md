@@ -1,6 +1,7 @@
 +++
 fragment = "content"
 weight = 100
+title = "Documentation"
 
 [sidebar]
   mobile_order = "top"

@@ -13,7 +13,7 @@ title = "Dockerv2"
 **Currently Docker hub is not supported and only publicly available containers are supported**  
 **This type is in experimental state**
 
-# Dockerv2
+## Dockerv2
 
 **Container vanity redirect**  
 _container.example.com/txtdirect -> gcr.io/some/container_
