@@ -9,7 +9,7 @@ particles = false
 title = "TXTDirect"
 subtitle = "DNS TXT-record based redirects"
 
-[header]
+[background_asset]
   image = "header.jpg"
 
 [asset]

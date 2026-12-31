@@ -6,7 +6,7 @@ background = "dark"
 title = "Hosted TXTDirect"
 subtitle = "Get started with our hosted TXTDirect instance"
 
-[header]
+[background_asset]
   image = "header.jpg"
 
 [asset]
