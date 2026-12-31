@@ -44,11 +44,11 @@ DefaultContentLanguage = "en"
   [params.fontawesome]
     subsets = ["brands", "solid"]
 
-  # Piwik tracking
-  [params.analytics.piwik]
-    url = "https://stats.okkur.net"
-    id = "12"
-    domain = "about.txtdirect.org" # Track subdomains via "*.example.com"
+  # Piwik tracking (disabled for now)
+  #[params.analytics.piwik]
+  #  url = "https://stats.okkur.net"
+  #  id = "12"
+  #  domain = "about.txtdirect.org" # Track subdomains via "*.example.com"
 
   [params.colors]
     primary = "#0071bc"
